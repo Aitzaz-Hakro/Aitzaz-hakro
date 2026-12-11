@@ -73,13 +73,20 @@
 
 ###
 
-
 <br clear="both">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aitzaz-Hakro/Aitzaz-Hakro/pacman-output/breakout-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aitzaz-Hakro/Aitzaz-Hakro/pacman-output/breakout-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Aitzaz-Hakro/Aitzaz-Hakro/pacman-output/breakout-contribution-graph.svg">
 </picture>
+
+<div align="center">
+  <a href="https://commit-history.com/Aitzaz-Hakro">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/Aitzaz-Hakro?theme=dark" />
+      <img alt="Aitzaz-Hakro's commit history" src="https://commit-history.com/embed/Aitzaz-Hakro" />
+    </picture>
+  </a>
+</div>
 
 ###
